@@ -1,0 +1,17 @@
+{
+  "component": "ffmpeg",
+  "version": "8.0.1",
+  "branch": "8.0",
+  "releaseTime": "2025-11-20",
+  "channel": "stable-2026-02",
+  "abi": "arm64-v8a",
+  "minSdk": 28,
+  "license": "LGPL-2.1-or-later",
+  "source": "https://github.com/hzw1199/Android-FFmpeg-Prebuilt (tag n8.0.1, NDK r28, 16KB page size)",
+  "upstream": "https://ffmpeg.org/releases/ffmpeg-8.0.1.tar.xz",
+  "binaryName": "libffmpeg.so",
+  "binarySize": 15309144,
+  "binarySha256": "206e84cd597408bbfaf51e27c14b17085590e639e40d568c28735077a6b708b3",
+  "packagedAt": "2026-10-28",
+  "notes": "LGPL 构建（--disable-gpl --disable-nonfree），静态链接 7 个核心库后合并为单一可执行文件，仅依赖 Android 系统库。"
+}

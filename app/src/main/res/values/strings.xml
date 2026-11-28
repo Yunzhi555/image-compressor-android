@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">图片压缩</string>
+    <string name="label_src">源目录（要压缩的图片所在文件夹）</string>
+    <string name="label_dst">输出目录（压缩结果保存位置）</string>
+    <string name="not_selected">未选择</string>
+    <string name="btn_select">选择</string>
+    <string name="label_quality">压缩质量</string>
+    <string name="label_suffix">输出后缀</string>
+    <string name="suffix_hint">_compressed</string>
+    <string name="label_workers">并发数（同时处理张数）</string>
+    <string name="cb_png_to_jpg">PNG → JPG（透明区域自动填白，直接按质量输出 .jpg）</string>
+    <string name="btn_start">开始压缩</string>
+    <string name="btn_stop">停止</string>
+    <string name="status_ready">就绪</string>
+    <string name="status_running">正在压缩…</string>
+    <string name="status_done">已完成</string>
+    <string name="status_stopped">已停止</string>
+    <string name="log_title">运行日志</string>
+
+    <string name="btn_component">FFmpeg 组件</string>
+    <string name="about_title">FFmpeg 组件</string>
+    <string name="label_update_url">组件更新源（manifest.json 地址，默认必须 HTTPS）</string>
+    <string name="btn_check_update">检查更新</string>
+    <string name="btn_apply_update">下载并应用</string>
+    <string name="btn_verify">校验当前组件</string>
+    <string name="btn_rollback">回滚到内置版本</string>
+    <string name="btn_export">导出组件包</string>
+    <string name="cb_allow_newer">允许安装 8.1 / 9.x 等超前分支（不推荐）</string>
+    <string name="cb_allow_http">允许 HTTP 调试源（仅 127.0.0.1 / localhost）</string>
+    <string name="about_ready">就绪</string>
+</resources>

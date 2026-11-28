@@ -1,0 +1,27 @@
+# Gradle / 构建产物
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 本机专用配置（含本地 SDK 绝对路径，换机器会失效）
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.hprof
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 与 jniLibs/libffmpeg.so 内容重复的联调包（15.3 MB），不入库
+test_artifacts/update/*.zip
+
+# 凭据：签名密钥、签名口令与打包了密钥的源码包都不入库（仅本地保留）
+keystore/
+keystore.properties
+deliverables/源码-*.zip

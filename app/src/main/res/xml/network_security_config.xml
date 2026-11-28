@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  默认只允许 HTTPS（组件更新源）。
+  例外：仅对本机回环地址放开明文，用于「连接 PC 上的本地 manifest + 组件包」调试；
+  这与目标机器同一局域网的其他地址都不放开。
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">127.0.0.1</domain>
+        <domain includeSubdomains="false">localhost</domain>
+    </domain-config>
+</network-security-config>
