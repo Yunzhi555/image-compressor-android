@@ -8,8 +8,11 @@
 
 ## 1. 目录结构
 
+> 模块划分、数据流、并发模型与组件体系的完整说明见 **[ARCHITECTURE.md](ARCHITECTURE.md)**。
+
 ```
 android_app/
+├── ARCHITECTURE.md                       # 架构说明（分层、数据流、并发、组件体系、扩展点）
 ├── blueprint/compress_images.py          # 原脚本副本（仅参考，不参与编译）
 ├── keystore/lsddh-release.jks            # 发布签名（本地保存，不入库；口令见本机密码管理器）
 ├── app/src/main/
